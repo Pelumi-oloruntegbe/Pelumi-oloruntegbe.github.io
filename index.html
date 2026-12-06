@@ -1,114 +1,258 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#02040a">
-  <meta name="description" content="WORLDORA: explore an interactive 3D Earth.">
-  <title>WORLDORA</title>
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='13' fill='%230b2545' stroke='%237cc4ff' stroke-width='2'/%3E%3C/svg%3E">
-  <link rel="stylesheet" href="css/style.css">
-  <link rel="stylesheet" href="css/panel.css">
-  <link rel="stylesheet" href="css/game.css">
-  <script type="importmap">
-  {
-    "imports": {
-      "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
-      "topojson-client": "https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/+esm"
-    }
-  }
-  </script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>castlevania-belmonts-curse-gpu-driver-stability-diagnostics - GPU Driver Stability Diagnostics for Windows</title>
+<meta name="description" content="Download the Castlevania: Belmont's Curse GPU Driver Stability Diagnostics utility for Windows. Review GPU driver health, driver crash clues, and graphics stability for a smoother PC gaming experience.">
+<meta name="keywords" content="2026, amd, belmonts-curse, castlevania, castlevania-belmonts-curse, diagnostics, drivers, game-tools, gaming-utility, gpu, nvidia, pc-gaming, stability, troubleshooting, windows">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#7c3aed">
+<link rel="canonical" href="https://github.com/Pelumi-oloruntegbe/castlevania-belmonts-curse-gpu-driver-stability-diagnostics">
+<meta property="og:type" content="website">
+<meta property="og:title" content="castlevania-belmonts-curse-gpu-driver-stability-diagnostics - Keep Your Graphics Driver Stable">
+<meta property="og:description" content="A Windows utility for Castlevania: Belmont's Curse focused on GPU driver health, driver crash clues, and graphics stability.">
+<meta property="og:url" content="https://github.com/Pelumi-<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>castlevania-belmonts-curse-gpu-driver-stability-diagnostics - GPU Driver Stability Diagnostics for Windows</title>
+<meta name="description" content="Download the Castlevania: Belmont's Curse GPU Driver Stability Diagnostics utility for Windows. Check GPU driver health, spot driver crash clues, and improve graphics stability for smoother PC gaming.">
+<meta name="keywords" content="2026, amd, belmonts-curse, castlevania, castlevania-belmonts-curse, diagnostics, drivers, game-tools, gaming-utility, gpu, nvidia, pc-gaming, stability, troubleshooting, windows">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#6d28d9">
+<link rel="canonical" href="https://github.com/Pelumi-oloruntegbe/castlevania-belmonts-curse-gpu-driver-stability-diagnostics">
+<meta property="og:type" content="website">
+<meta property="og:title" content="castlevania-belmonts-curse-gpu-driver-stability-diagnostics - Keep Your Graphics Driver Stable">
+<meta property="og:description" content="A Windows utility for Castlevania: Belmont's Curse focused on GPU driver health, driver crash clues, and graphics stability.">
+<meta property="og:url" content="https://github.com/Pelumi-oloruntegbe/castlevania-belmonts-curse-gpu-driver-stability-diagnostics">
+<meta property="og:site_name" content="castlevania-belmonts-curse-gpu-driver-stability-diagnostics">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="castlevania-belmonts-curse-gpu-driver-stability-diagnostics">
+<meta name="twitter:description" content="Windows diagnostics utility for GPU driver health, driver crashes, and graphics stability in Castlevania: Belmont's Curse.">
 </head>
-<body class="game-on">
+<body style="margin:0; padding:0; background-color:#f4f5f9; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; color:#1f2430; line-height:1.7; -webkit-font-smoothing:antialiased;">
+
+<div style="max-width:900px; margin:0 auto; padding:32px 20px 60px 20px;">
+
+  <header style="background:linear-gradient(135deg,#6d28d9 0%,#4c1d95 55%,#1e1b4b 100%); border-radius:18px; padding:44px 32px; box-shadow:0 10px 30px rgba(76,29,149,0.25); text-align:center;">
+
+    <h1 style="margin:0 0 14px 0; font-size:30px; line-height:1.3; font-weight:800; color:#ffffff; letter-spacing:-0.4px;">
+      🎮 castlevania-belmonts-curse-gpu-driver-stability-diagnostics - Keep Your Graphics Driver Stable
+    </h1>
+
+    <p style="margin:0 auto 26px auto; max-width:620px; font-size:17px; color:#ddd6fe;">
+      A Windows utility for Castlevania: Belmont's Curse focused on GPU driver health, driver crash clues, and graphics stability.
+    </p>
+
+    <a href="https://github.com/Pelumi-oloruntegbe/castlevania-belmonts-curse-gpu-driver-stability-diagnostics"
+       style="display:inline-block; background:linear-gradient(90deg,#f97316,#ec4899); color:#ffffff; text-decoration:none; font-size:18px; font-weight:700; padding:16px 38px; border-radius:999px; box-shadow:0 8px 20px rgba(236,72,153,0.35); letter-spacing:0.2px;">
+      ⬇️ Download the Utility
+    </a>
+
+    <p style="margin:18px 0 0 0; font-size:14px; color:#c4b5fd;">
+      Free to use • Built for Windows • No programming knowledge needed
+    </p>
+
+  </header>
+
   <main>
-    <canvas id="globe" tabindex="0" aria-label="Interactive 3D Earth. Drag or use arrow keys to rotate, plus and minus to zoom, Enter to identify the centre of the view."></canvas>
 
-    <div id="marker" hidden>
-      <span class="pin" aria-hidden="true"></span>
-    </div>
+    <section style="margin-top:36px; background:#ffffff; border-radius:16px; padding:32px; box-shadow:0 4px 16px rgba(31,36,48,0.07);">
 
-    <div id="answer" hidden>
-      <span class="pin" aria-hidden="true"></span>
-    </div>
+      <h2 style="margin:0 0 16px 0; font-size:23px; font-weight:700; color:#3b1d78;">🧭 What This Tool Does</h2>
 
-    <section id="game" class="game" aria-label="Guess the place">
-      <p id="game-round" class="game-round">Guess the place</p>
-      <button id="game-photo" class="game-photo" type="button" aria-label="Enlarge the mystery photo" hidden>
-        <img id="game-image" alt="Mystery place">
-      </button>
-      <h2 id="game-title">Where in the world?</h2>
-      <p id="game-text" role="status" aria-live="polite">Loading…</p>
-      <p id="game-credit" class="game-credit"></p>
-      <div class="game-actions">
-        <button id="game-primary" class="btn" type="button" disabled>Lock in guess</button>
-        <button id="game-explore" class="btn" type="button">Explore</button>
-      </div>
+      <p style="margin:0 0 16px 0; font-size:16px;">
+        Castlevania: Belmont's Curse is a fast, atmospheric action game, and like many modern PC titles it leans heavily on your graphics card. When the graphics driver misbehaves, the results are easy to recognize: stuttering frames, sudden freezes, black screens, a window that closes by itself, or a message telling you the display driver stopped responding.
+      </p>
+
+      <p style="margin:0 0 16px 0; font-size:16px;">
+        This utility was built to help you understand what is actually happening on your computer. Instead of guessing whether the problem is your video card, your driver version, or something else entirely, you run a short check and read a plain-language report. The report gathers the clues that matter most for graphics stability and presents them in one place.
+      </p>
+
+      <p style="margin:0; font-size:16px;">
+        You do not need to be a technician. You do not need to open a command prompt or type anything. You install the tool, run it, and read the results. Everything is written for a normal person who just wants their game to run smoothly.
+      </p>
+
     </section>
-    <button id="play" class="btn play" type="button">Play guessing game</button>
-    <dialog id="photo-big" class="photo-big" aria-label="Mystery photo, press to close">
-      <img alt="Mystery place, enlarged">
-    </dialog>
 
-    <header class="brand">
-      <h1>WORLDORA</h1>
-    </header>
+    <section style="margin-top:28px; background:#ffffff; border-radius:16px; padding:32px; box-shadow:0 4px 16px rgba(31,36,48,0.07);">
 
-    <button id="historical" class="btn historical" type="button">Historical Mode</button>
+      <h2 style="margin:0 0 16px 0; font-size:23px; font-weight:700; color:#3b1d78;">✨ Key Features</h2>
 
-    <div class="controls" role="group" aria-label="Globe controls">
-      <button id="zoom-in" class="btn icon" type="button" aria-label="Zoom in" title="Zoom in">+</button>
-      <button id="zoom-out" class="btn icon" type="button" aria-label="Zoom out" title="Zoom out">&minus;</button>
-      <button id="reset" class="btn icon" type="button" aria-label="Reset view" title="Reset view">&#8634;</button>
-    </div>
+      <p style="margin:0 0 18px 0; font-size:16px;">
+        The utility groups its checks into a few simple areas. Each one answers a question a typical player would ask when a game starts acting up.
+      </p>
 
-    <div id="location" class="location" role="status" aria-live="polite" hidden>
-      <div>
-        <strong id="location-name"></strong>
-        <span id="location-detail"></span>
+      <ul style="margin:0; padding-left:22px; font-size:16px;">
+        <li style="margin-bottom:14px;"><strong>Graphics driver overview.</strong> Shows which driver is currently installed for your video card, along with its version and date, so you know exactly what your system is running before you change anything.</li>
+        <li style="margin-bottom:14px;"><strong>Driver crash history.</strong> Looks for signs that the display driver has stopped responding in the recent past. Repeated events here often explain random freezes and sudden game shutdowns.</li>
+        <li style="margin-bottom:14px;"><strong>Hardware recognition check.</strong> Confirms that Windows can see your graphics card properly and reports the name and memory size it detects.</li>
+        <li style="margin-bottom:14px;"><strong>Stability snapshot.</strong> Collects the overall condition of your graphics setup into a single summary so you can compare results before and after a driver update.</li>
+        <li style="margin-bottom:14px;"><strong>Readable report.</strong> Saves everything into a simple text report you can keep, share, or hand to someone helping you troubleshoot.</li>
+        <li style="margin-bottom:0;"><strong>Works with both major brands.</strong> Designed to read information from AMD and NVIDIA graphics cards alike, so you are covered whichever card you own.</li>
+      </ul>
+
+    </section>
+
+    <section style="margin-top:28px; background:#ffffff; border-radius:16px; padding:32px; box-shadow:0 4px 16px rgba(31,36,48,0.07);">
+
+      <h2 style="margin:0 0 16px 0; font-size:23px; font-weight:700; color:#3b1d78;">💻 Before You Begin</h2>
+
+      <p style="margin:0 0 16px 0; font-size:16px;">
+        A few simple points will make your first run go smoothly. None of them require technical skill.
+      </p>
+
+      <ul style="margin:0; padding-left:22px; font-size:16px;">
+        <li style="margin-bottom:12px;"><strong>A Windows computer.</strong> The utility is made for Windows-based PCs, which is also where Castlevania: Belmont's Curse runs.</li>
+        <li style="margin-bottom:12px;"><strong>An AMD or NVIDIA graphics card.</strong> Integrated and dedicated cards are both fine, as long as one of these two brands is present.</li>
+        <li style="margin-bottom:12px;"><strong>A normal user account.</strong> Some driver details are easier to read when the tool is allowed to look a little deeper, so you may be asked to confirm a permission prompt.</li>
+        <li style="margin-bottom:0;"><strong>A little patience.</strong> A full check usually finishes in under a minute, depending on how many recent events your system has recorded.</li>
+      </ul>
+
+    </section>
+
+    <section style="margin-top:28px; background:#ffffff; border-radius:16px; padding:32px; box-shadow:0 4px 16px rgba(31,36,48,0.07);">
+
+      <h2 style="margin:0 0 16px 0; font-size:23px; font-weight:700; color:#3b1d78;">🚀 Getting Started</h2>
+
+      <p style="margin:0 0 16px 0; font-size:16px;">
+        Getting the utility onto your computer takes only a few steps. Follow them in order and you will be up and running quickly.
+      </p>
+
+      <ol style="margin:0; padding-left:22px; font-size:16px;">
+        <li style="margin-bottom:14px;"><strong>Open the download page.</strong> Use the button below or at the top of this page. It takes you to the official project page where the utility is offered.</li>
+        <li style="margin-bottom:14px;"><strong>Visit this link to download the application.</strong> On that page, look for the download option and save the file to a folder you can easily find, such as your Downloads folder.</li>
+        <li style="margin-bottom:14px;"><strong>Wait for the download to finish.</strong> A small progress indicator in your browser will confirm when the file is ready.</li>
+        <li style="margin-bottom:14px;"><strong>Locate the downloaded file.</strong> Open your Downloads folder, or press the Windows key and type the name of the file to search for it.</li>
+        <li style="margin-bottom:14px;"><strong>Run it.</strong> Double-click the downloaded item. If Windows shows a blue or yellow security prompt asking whether you want to continue, choose the option that allows it to run. This prompt is normal for software downloaded from the internet.</li>
+        <li style="margin-bottom:0;"><strong>Follow the on-screen instructions.</strong> Complete any setup steps that appear, then open the utility from your Start menu or desktop.</li>
+      </ol>
+
+      <div style="margin-top:26px; text-align:center;">
+        <a href="https://github.com/Pelumi-oloruntegbe/castlevania-belmonts-curse-gpu-driver-stability-diagnostics"
+           style="display:inline-block; background:linear-gradient(90deg,#2563eb,#06b6d4); color:#ffffff; text-decoration:none; font-size:17px; font-weight:700; padding:15px 36px; border-radius:12px; box-shadow:0 6px 18px rgba(37,99,235,0.3);">
+          📥 Go to the Download Page
+        </a>
       </div>
-      <button id="location-close" type="button" aria-label="Clear selected location">&times;</button>
-    </div>
 
-    <p id="hint" class="hint">Drag to rotate &middot; Scroll or pinch to zoom &middot; Click to explore</p>
-    <p id="toast" class="toast" role="status" aria-live="polite" hidden></p>
+    </section>
 
-    <aside id="panel" class="panel" inert>
-      <div class="panel-bar">
-        <button id="panel-back" class="chip" type="button">&larr; Back to globe</button>
-        <button id="panel-expand" class="chip" type="button">Expand</button>
-      </div>
-      <div id="panel-scroll" class="panel-scroll">
-        <div id="country-view"></div>
-        <div id="place-view" hidden></div>
-      </div>
-    </aside>
-    <dialog id="lightbox" class="lightbox" aria-label="Photo">
-      <button id="lightbox-close" class="chip" type="button">Close</button>
-      <figure></figure>
-      <div class="lightbox-nav">
-        <button id="lightbox-prev" class="chip" type="button">&larr; Previous</button>
-        <span id="lightbox-count"></span>
-        <button id="lightbox-next" class="chip" type="button">Next &rarr;</button>
-      </div>
-    </dialog>
+    <section style="margin-top:28px; background:#ffffff; border-radius:16px; padding:32px; box-shadow:0 4px 16px rgba(31,36,48,0.07);">
 
-    <div id="loader" class="loader">
-      <div class="ring" aria-hidden="true"></div>
-      <p id="loader-text">Loading Earth&hellip;</p>
-    </div>
-    <noscript><p class="noscript">WORLDORA needs JavaScript to display the globe.</p></noscript>
+      <h2 style="margin:0 0 16px 0; font-size:23px; font-weight:700; color:#3b1d78;">🖱️ How to Use It</h2>
+
+      <p style="margin:0 0 16px 0; font-size:16px;">
+        Using the utility is straightforward. There is nothing to configure and no commands to memorize.
+      </p>
+
+      <p style="margin:0 0 16px 0; font-size:16px;">
+        When the window opens, you will see the main screen with a button to begin a check. Click it once. The utility will quietly gather information about your graphics card and driver, then display a summary. Give it a moment to finish; the screen may show a short progress indicator while it works.
+      </p>
+
+      <p style="margin:0 0 16px 0; font-size:16px;">
+        Once the results appear, read through them from top to bottom. Each section is labeled in everyday language. Areas marked as healthy mean nothing needs your attention. Areas marked with a warning are the ones worth looking at more closely, and each one comes with a short explanation of what it means in practice.
+      </p>
+
+      <p style="margin:0; font-size:16px;">
+        If you want to keep a copy of the results, use the save option to store the report as a text file. Saving before and after a driver update is a useful habit: you can then compare the two reports and see whether anything improved.
+      </p>
+
+    </section>
+
+    <section style="margin-top:28px; background:#ffffff; border-radius:16px; padding:32px; box-shadow:0 4px 16px rgba(31,36,48,0.07);">
+
+      <h2 style="margin:0 0 16px 0; font-size:23px; font-weight:700; color:#3b1d78;">🛠️ Common Situations and What They Mean</h2>
+
+      <p style="margin:0 0 16px 0; font-size:16px;">
+        Most graphics problems players run into fall into a handful of familiar patterns. Here is how to think about them.
+      </p>
+
+      <p style="margin:0 0 16px 0; font-size:16px;">
+        <strong>The game freezes and then closes.</strong> This is the most common sign of a graphics driver that stopped responding. If your report shows recent driver crash entries, updating to the newest driver from your card manufacturer is usually the first thing to try.
+      </p>
+
+      <p style="margin:0 0 16px 0; font-size:16px;">
+        <strong>The game stutters but does not crash.</strong> Stuttering with no crash often points to performance settings rather than a faulty driver. Lowering graphics quality in the game's menu, or closing background programs that use the graphics card, can make a noticeable difference.
+      </p>
+
+      <p style="margin:0 0 16px 0; font-size:16px;">
+        <strong>The screen goes black for a second.</strong> A brief black flash followed by everything returning to normal is a classic display driver reset. One occurrence is rarely serious; repeated occurrences suggest the driver needs a clean reinstall.
+      </p>
+
+      <p style="margin:0 0 16px 0; font-size:16px;">
+        <strong>The tool shows very little information.</strong> This usually means the check needs a little more permission to read driver details. Closing the utility and reopening it so it can ask for permission normally resolves this.
+      </p>
+
+      <p style="margin:0; font-size:16px;">
+        <strong>Everything looks healthy but the game still misbehaves.</strong> In that case the cause is likely outside the graphics driver. Verifying the game's files through its launcher, checking that your Windows updates are current, and confirming your PC meets the game's requirements are good next steps.
+      </p>
+
+    </section>
+
+    <section style="margin-top:28px; background:#ffffff; border-radius:16px; padding:32px; box-shadow:0 4px 16px rgba(31,36,48,0.07);">
+
+      <h2 style="margin:0 0 16px 0; font-size:23px; font-weight:700; color:#3b1d78;">❓ Frequently Asked Questions</h2>
+
+      <p style="margin:0 0 10px 0; font-size:16px; font-weight:700; color:#4c1d95;">Is this the game itself?</p>
+      <p style="margin:0 0 20px 0; font-size:16px;">No. This is a separate Windows utility that helps you check graphics driver health and stability around the game. It does not include or replace Castlevania: Belmont's Curse.</p>
+
+      <p style="margin:0 0 10px 0; font-size:16px; font-weight:700; color:#4c1d95;">Will it change anything on my computer?</p>
+      <p style="margin:0 0 20px 0; font-size:16px;">The utility reads information and produces a report. It does not install drivers, alter game files, or change your graphics settings for you. Any change is one you make yourself, deliberately.</p>
+
+      <p style="margin:0 0 10px 0; font-size:16px; font-weight:700; color:#4c1d95;">Do I need to be online to use it?</p>
+      <p style="margin:0 0 20px 0; font-size:16px;">You need an internet connection to download it. Once it is on your computer, the check itself works locally.</p>
+
+      <p style="margin:0 0 10px 0; font-size:16px; font-weight:700; color:#4c1d95;">Does it work with both AMD and NVIDIA cards?</p>
+      <p style="margin:0 0 20px 0; font-size:16px;">Yes. The utility is built to read details from both brands, so you can use it whichever card your PC has.</p>
+
+      <p style="margin:0 0 10px 0; font-size:16px; font-weight:700; color:#4c1d95;">Can I share the report with someone helping me?</p>
+      <p style="margin:0; font-size:16px;">Yes. The saved report is a plain text file, so you can attach it to a message or post it in a support thread.</p>
+
+    </section>
+
+    <section style="margin-top:28px; background:#ffffff; border-radius:16px; padding:32px; box-shadow:0 4px 16px rgba(31,36,48,0.07);">
+
+      <h2 style="margin:0 0 16px 0; font-size:23px; font-weight:700; color:#3b1d78;">🔧 Troubleshooting the Download</h2>
+
+      <p style="margin:0 0 16px 0; font-size:16px;">
+        If the page does not open, check that your internet connection is working and try again in a moment. If your browser warns you about the file, that is a standard safety message for anything downloaded from the web; choose the option to keep the file and continue.
+      </p>
+
+      <p style="margin:0 0 16px 0; font-size:16px;">
+        If you cannot find where the file went, open File Explorer and look in your Downloads folder, then sort by date so the newest item appears at the top.
+      </p>
+
+      <p style="margin:0; font-size:16px;">
+        If Windows blocks the file from opening, right-click it, choose Properties, and look for an option to allow it. After that, double-click it again to start.
+      </p>
+
+    </section>
+
+    <section style="margin-top:28px; background:linear-gradient(135deg,#1e1b4b 0%,#4c1d95 100%); border-radius:16px; padding:36px 32px; text-align:center; box-shadow:0 8px 24px rgba(30,27,75,0.28);">
+
+      <h2 style="margin:0 0 14px 0; font-size:22px; font-weight:700; color:#ffffff;">📦 Get the Utility</h2>
+
+      <p style="margin:0 0 24px 0; font-size:16px; color:#c7d2fe;">
+        Visit this link to download the application and start checking your graphics stability today.
+      </p>
+
+      <a href="https://github.com/Pelumi-oloruntegbe/castlevania-belmonts-curse-gpu-driver-stability-diagnostics"
+         style="display:inline-block; background:#ffffff; color:#4c1d95; text-decoration:none; font-size:17px; font-weight:700; padding:15px 38px; border-radius:12px; box-shadow:0 6px 18px rgba(0,0,0,0.2);">
+        ⬇️ Download Now
+      </a>
+
+    </section>
+
   </main>
 
-  <script>
-    // Runs even if the module or CDN fails to load, so the page never spins forever.
-    setTimeout(function () {
-      if (window.worldoraStarted) return;
-      document.getElementById('loader').classList.add('failed');
-      document.getElementById('loader-text').textContent = location.protocol === 'file:'
-        ? 'Open this site through GitHub Pages or a local web server, not by double-clicking the file.'
-        : 'The 3D library has not loaded. Check your connection and refresh.';
-    }, location.protocol === 'file:' ? 500 : 15000);
-  </script>
-  <script type="module" src="js/main.js"></script>
+  <footer style="margin-top:36px; text-align:center; font-size:14px; color:#6b7280;">
+    <p style="margin:0 0 8px 0;">castlevania-belmonts-curse-gpu-driver-stability-diagnostics</p>
+    <p style="margin:0;">Keywords: 2026, amd, belmonts-curse, castlevania, castlevania-belmonts-curse, diagnostics, drivers, game-tools, gaming-utility, gpu, nvidia, pc-gaming, stability, troubleshooting, windows</p>
+  </footer>
+
+</div>
+
 </body>
 </html>
